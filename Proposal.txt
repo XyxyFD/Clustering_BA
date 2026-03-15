@@ -1,0 +1,410 @@
+================================================================================
+PROPOSAL FOR BACHELOR'S THESIS
+================================================================================
+
+Titel:      Entwurf und Evaluation einer CRM-basierten Kundensegmentierung
+            in einem B2B-Kleinunternehmen
+
+Autor:      Felix Dallinger
+Student ID: 2310256007
+Studiengang:Wirtschaftsinformatik
+Betreuer:   Niklas Frassl
+Version:    1.0
+Datum:      26.02.2026
+
+Institution: FH Technikum Wien – University of Applied Sciences
+
+================================================================================
+INHALTSÜBERSICHT
+================================================================================
+
+  1. Problembereich (Problem Area)
+  2. Aufgabenbeschreibung (Task Description)
+  3. Forschungsfragen (Research Questions)
+  4. Methoden (Methods)
+  5. Erwartete Ergebnisse (Expected Results)
+  6. Übersichtstabelle: Forschungsfragen – Methoden – Ergebnisse
+  7. Meilensteinplan (Milestone Plan)
+  8. Projektbalkendiagramm (Project Bar Chart)
+  9. Geplante Inhaltsstruktur der Arbeit (Table of Contents)
+ 10. Literatur (Literature)
+
+================================================================================
+1. PROBLEMBEREICH (PROBLEM AREA)
+================================================================================
+
+Kundensegmentierung gilt heute als zentraler Bestandteil des Marketings, um
+Marketing- und Vertriebsentscheidungen gezielt an unterschiedliche
+Kundengruppen anzupassen und Unternehmensressourcen strategischer einzusetzen.
+Sie bildet die Grundlage für personalisierte Kampagnen, effizientere
+Ressourcennutzung und eine gezielte Betreuung besonders wertvoller
+Kund*innen, da unterschiedliche Segmente unterschiedliche Bedürfnisse,
+Nutzungsprofile und Wertbeiträge aufweisen. Mit der zunehmenden Verfügbarkeit
+umfangreicher Kunden- und CRM-Daten spielt zunehmend Data-Mining und
+Machine-Learning eine wichtige Rolle, um verborgene Muster im Kundenstamm zu
+identifizieren (Bansal, 2023).
+
+Trotz der wachsenden Bedeutung datengetriebener Kundensegmentierung zeigen
+aktuelle Studien, dass insbesondere B2B-Unternehmen bei der praktischen
+Umsetzung vor erheblichen Herausforderungen stehen. Während einige Studien
+(Bansal, 2023; Titus Zira Fate et al., 2025; Ziafat and Shakeri, 2014) zeigen,
+dass Clusterverfahren wie K-Means, hierarchisches Clustering und DBSCAN
+grundsätzlich zur Identifikation von praktisch nutzbaren Kundensegmenten
+geeignet sind und in verschiedenen Kontexten erfolgreich eingesetzt wurden,
+konzentrieren sich viele Arbeiten auf gut vorbereitete Datensätze,
+E-Commerce-Anwendungen oder größere Unternehmen mit ausgereifter analytischer
+Infrastruktur.
+
+B2B-Märkte sind aufgrund längerer Verkaufszyklen, komplexen
+Kundenbeziehungen und häufig maßgeschneiderten Lösungen deutlich komplexer
+als klassische B2C-Märkte. Des Weiteren ist B2B-Kundensegmentierung im
+Vergleich zu B2C-Märkten bislang weniger erforscht. Untersuchte Unternehmen
+berichten, dass die Qualität und Verfügbarkeit von Kundendaten,
+organisatorischer Widerstand sowie fehlende infrastrukturelle Voraussetzungen
+zentrale Hürden bei der Einführung und Umsetzung von Segmentierungsansätzen
+darstellen (Florek, 2025; Paramita and Hariguna, 2024).
+
+Gleichzeitig zeigen Arbeiten zu Clusterverfahren für die
+Kundensegmentierung, dass es kein universell „bestes" Clustering-Verfahren
+gibt, sondern dass die Eignung von Algorithmen wie K-Means, hierarchisches
+Clustering und DBSCAN stark von Datenqualität, Datenstruktur und den
+jeweiligen fachlichen Anforderungen abhängt (Titus Zira Fate et al., 2025).
+
+Hinzu kommt, dass Informationssuche und Kaufentscheidungen in B2B-Kontexten
+stärker formalisiert ablaufen als im Konsumgüterbereich, da Entscheidungen
+häufig von mehreren beteiligten Personen in gemeinschaftlichen
+Entscheidungsstrukturen getroffen werden, was die Abbildung und
+Segmentierung von Kundenbeziehungen zusätzlich erschwert
+(Mora Cortez et al., 2021).
+
+Für B2B-Kleinunternehmen mit begrenzten Kapazitäten, komplexen
+Kundenbeziehungen und spezifischen Herausforderungen in der Datenerfassung
+bleibt hingegen weitgehend offen, wie ein praxistauglicher, wiederholbarer
+Prozess von der Rohdatentransformation bis zur nutzbaren Segmentierung
+konkret aussehen kann.
+
+Vor diesem Hintergrund zielt die vorliegende Arbeit darauf ab, einen
+strukturierten Workflow für eine CRM-basierte Kundensegmentierung zu
+entwerfen und an realen Daten des Fallunternehmens zu erproben. Dabei werden
+verschiedene Clusterverfahren angewendet und ihre Ergebnisse mit geeigneten
+Validitätsmaßen bewertet, um zu untersuchen, welche Ansätze sich unter den
+gegebenen Bedingungen besonders eignen und wie die resultierenden Segmente
+für Marketing- und Vertriebsentscheidungen interpretiert und genutzt werden
+können. Auf diese Weise adressiert die Arbeit sowohl eine praktische
+Problemstellung des betrachteten Unternehmens als auch eine Forschungslücke
+an der Schnittstelle von B2B-Kundensegmentierung, CRM-Daten und
+ressourcenbeschränkten Kleinunternehmen.
+
+Im Rahmen dieser Arbeit steht die Kundensegmentierung auf Basis von CRM-Daten
+in einem B2B-Kleinunternehmen im Mittelpunkt, in dem zwar umfangreiche
+Kunden- und Kontaktdaten vorliegen, bislang jedoch keine systematische,
+datengetriebene Segmentierung umgesetzt wird. Das zugrunde liegende
+CRM-System enthält Informationen zu Firmen und Ansprechpersonen, die teilweise
+unvollständig, inkonsistent oder nur eingeschränkt strukturiert sind, sodass
+die Datenqualität für analytische Zwecke nicht optimal ist. Zugleich stehen
+nur begrenzte personelle Ressourcen und wenig spezialisiertes Know-how im
+Bereich Data Analytics und Machine Learning zur Verfügung.
+
+================================================================================
+2. AUFGABENBESCHREIBUNG (TASK DESCRIPTION)
+================================================================================
+
+Ziel dieser Bachelorarbeit ist der Entwurf und die Evaluierung eines
+strukturierten, CRM-basierten Workflows zur Kundensegmentierung in einem
+B2B-Kleinunternehmen. Ausgangspunkt der Arbeit sind reale CRM-Daten eines
+ausgewählten Fallunternehmens, die Informationen zu Firmen, Ansprechpersonen
+sowie zu Angebots- und Auftragsaktivitäten enthalten und in ihrer
+ursprünglichen Form nicht unmittelbar für analytische Zwecke geeignet sind.
+
+SCHRITT 1 – Datenanalyse & Transformation:
+Im ersten Schritt werden die vorhandenen CRM-Daten explorativ analysiert,
+bereinigt und transformiert. Dazu zählen unter anderem die Identifikation und
+Behandlung von Dateninkonsistenzen, die Zusammenführung relevanter
+Datenquellen sowie die Ableitung geeigneter Merkmale auf Kundenebene. Ziel
+dieses Schrittes ist es, einen konsistenten und nachvollziehbaren Datensatz zu
+erstellen, der als Grundlage für die anschließende Clusteranalyse dient.
+
+SCHRITT 2 – Clusteranalyse & Evaluation:
+Darauf aufbauend werden verschiedene Clusterverfahren angewendet, um
+unterschiedliche Ansätze der Kundensegmentierung zu vergleichen. Die
+resultierenden Clusterlösungen werden mithilfe geeigneter Gütemaße quantitativ
+bewertet, um ihre Stabilität und Trennschärfe zu analysieren. Ergänzend zur
+quantitativen Evaluation erfolgt eine qualitative Bewertung der identifizierten
+Kundensegmente im Rahmen eines leitfadengestützten Interviews mit dem
+Geschäftsführer des Unternehmens.
+
+SCHRITT 3 – Vergleich & Diskussion:
+Abschließend werden die Ergebnisse der verschiedenen Clusterverfahren
+miteinander verglichen und hinsichtlich ihrer Eignung für den praktischen
+Einsatz in einem B2B-Kleinunternehmen diskutiert. Die Arbeit soll aufzeigen,
+wie eine datengetriebene Kundensegmentierung unter realistischen
+Rahmenbedingungen umgesetzt werden kann.
+
+ZIELGRUPPE:
+- Mitarbeitende und Entscheidungsträger aus Marketing und Vertrieb in
+  B2B-Kleinunternehmen
+- Studierende der Wirtschaftsinformatik
+- Forschende im Bereich CRM-Datenanalyse und datengetriebenem B2B-Marketing
+
+================================================================================
+3. FORSCHUNGSFRAGEN (RESEARCH QUESTIONS)
+================================================================================
+
+ZENTRALE FORSCHUNGSFRAGE (CRQ):
+  Wie kann ein strukturierter, CRM-basierter Workflow zur
+  Kundensegmentierung in einem B2B-Kleinunternehmen entworfen und evaluiert
+  werden, um aussagekräftige Kundensegmente abzuleiten?
+
+--------------------------------------------------------------------------------
+
+SRQ1: Merkmalsauswahl
+  Welche Merkmale sind unter Berücksichtigung theoretischer
+  Segmentierungsansätze und unternehmensspezifischer Anforderungen für die
+  Bildung marketingrelevanter Kundensegmente geeignet?
+
+  → Ziel: Klären, welche Informationen bei der Clusteranalyse berücksichtigt
+    werden sollen.
+
+SRQ2: Datentransformation
+  Wie müssen CRM-Daten transformiert werden, um Clusteranalysen durchführen
+  zu können?
+
+  → Ziel: Klären, wie Rohdaten bearbeitet werden müssen, um Clusterverfahren
+    sinnvoll anwenden zu können.
+
+SRQ3: Vergleich Clusterverfahren
+  Wie unterscheiden sich verschiedene Clusterverfahren bei der Anwendung auf
+  den vorliegenden CRM-Datensatz hinsichtlich der erzeugten
+  Segmentstrukturen und quantitativen Validitätskennzahlen?
+
+  → Ziel: Verschiedene Clusterverfahren anwenden und Ergebnisse vergleichen.
+
+SRQ4: Firmen vs. Ansprechpersonen
+  Welche Unterschiede gibt es bei der Kundensegmentierung zwischen
+  Ansprechpersonen und Firmen?
+
+  → Ziel: Unterschiede zwischen den Clustern von Ansprechpartnern und
+    Firmen herausfinden.
+
+SRQ5: Interpretation der Ergebnisse
+  Wie können die Ergebnisse der Clusteranalysen sinnvoll interpretiert
+  werden?
+
+  → Ziel: Untersuchen, inwiefern die identifizierten Ergebnisse zur
+    Unterstützung betrieblicher Entscheidungen beitragen.
+
+================================================================================
+4. METHODEN (METHODS)
+================================================================================
+
+ZENTRALE FORSCHUNGSFRAGE:
+  Die zentrale Forschungsfrage wird durch die Beantwortung der
+  Sub-Research-Questions adressiert. Vorab wird eine systematische
+  Literaturrecherche zu CRM-basierter Kundensegmentierung, Clusterverfahren
+  im Marketing sowie datengetriebener Segmentierung im B2B-Kontext
+  durchgeführt.
+
+------------------------------------------------------------
+Methode zu SRQ1:
+  - Systematische Literaturrecherche zu theoretischen Segmentierungsansätzen
+    im B2B-Marketing, CRM-basierter Kundensegmentierung sowie relevanten
+    Kundenwert- und Verhaltensmodellen
+  - Quantitative explorative Datenanalyse des CRM-Datensatzes
+  - Prüfung: Welche theoretisch identifizierten Merkmale sind operationalisierbar?
+  - Analyse statistischer Verteilungen und Varianz
+  - Korrelationsanalyse zur Vermeidung von Redundanzen
+
+------------------------------------------------------------
+Methode zu SRQ2:
+  - Quantitative Datenanalyse des CRM-Datensatzes
+  - Umfasst: Datenqualitätsanalyse, Bereinigung, Transformation
+    (kategoriale & numerische Variablen), Aggregation, Skalierung,
+    Standardisierung
+  - Ziel: Transparenter Vorverarbeitungsworkflow von Rohdaten zu
+    clusteranalysefähigem Datensatz
+
+------------------------------------------------------------
+Methode zu SRQ3:
+  - Vergleichendes Experiment mit folgenden Clusterverfahren:
+      • K-Means Clustering
+      • Hierarchisches Clustering (Ward- und Single-Linkage)
+      • Dichtebasierte Verfahren: DBSCAN / HDBSCAN
+  - Variation der Parametereinstellungen
+  - Quantitative Evaluation mit internen Validitätsmaßen:
+      • Silhouette Score
+      • Davies–Bouldin Index
+
+------------------------------------------------------------
+Methode zu SRQ4:
+  - Vergleichende quantitative Analyse
+  - Zwei getrennte Segmentierungsworkflows:
+      • Workflow A: auf Basis von CRM-Daten auf Firmenebene
+      • Workflow B: auf Basis von Daten zu einzelnen Ansprechpersonen
+  - Vergleich der Cluster hinsichtlich Struktur, Interpretierbarkeit
+    und Segmentierungsmustern
+
+------------------------------------------------------------
+Methode zu SRQ5:
+  - Leitfadengestütztes Experteninterview mit dem Geschäftsführer des
+    B2B-Unternehmens
+  - Qualitative Inhaltsanalyse
+  - Bewertung: praktische Nutzbarkeit, Interpretierbarkeit, geschäftliche
+    Relevanz der identifizierten Segmente
+  - Verknüpfung qualitativer und quantitativer Ergebnisse
+
+================================================================================
+5. ERWARTETE ERGEBNISSE (EXPECTED RESULTS)
+================================================================================
+
+  - Eine vollständige Pipeline in Jupyter Notebooks (Python), die alle
+    Analysen, Visualisierungen und Interpretationen enthält
+  - Eine Vergleichstabelle der verschiedenen Clusterergebnisse
+  - Ein Interview, das die praktische Relevanz der Ergebnisse dokumentiert
+
+================================================================================
+6. ÜBERSICHTSTABELLE: FORSCHUNGSFRAGEN – METHODEN – ERGEBNISSE
+================================================================================
+
+┌─────────┬──────────────────────────────────────────┬───────────────────────────────┬──────────────────────────────────────────┐
+│ ID      │ Forschungsfrage                           │ Methode(n)                    │ Erwartetes Ergebnis                      │
+├─────────┼──────────────────────────────────────────┼───────────────────────────────┼──────────────────────────────────────────┤
+│ CRQ     │ Wie kann ein strukturierter, CRM-basierter│ Siehe SRQ-Methoden            │ Strukturierte Übersicht zum Stand der    │
+│         │ Workflow zur Kundensegmentierung in einem │                               │ Forschung zu CRM-basierter               │
+│         │ B2B-Kleinunternehmen entworfen und        │                               │ Kundensegmentierung, Clusterverfahren    │
+│         │ evaluiert werden?                         │                               │ im Marketing und datengetriebener        │
+│         │                                           │                               │ B2B-Segmentierung                        │
+├─────────┼──────────────────────────────────────────┼───────────────────────────────┼──────────────────────────────────────────┤
+│ SRQ1    │ Welche Merkmale sind für die Bildung      │ Systematische                 │ Theoretisch fundiertes und               │
+│         │ marketingrelevanter Kundensegmente        │ Literaturrecherche +          │ datenbasiert geeignetes Merkmalsset      │
+│         │ geeignet?                                 │ Quantitative Datenanalyse     │ für die Clusteranalyse                   │
+├─────────┼──────────────────────────────────────────┼───────────────────────────────┼──────────────────────────────────────────┤
+│ SRQ2    │ Wie müssen CRM-Daten transformiert        │ Quantitative Datenanalyse     │ Transparenter Aufbereitungs- und         │
+│         │ werden?                                   │                               │ Transformationsworkflow inkl.            │
+│         │                                           │                               │ Dokumentation aller Schritte            │
+├─────────┼──────────────────────────────────────────┼───────────────────────────────┼──────────────────────────────────────────┤
+│ SRQ3    │ Wie unterscheiden sich verschiedene       │ Vergleichendes Experiment +   │ Vergleichende Darstellung der            │
+│         │ Clusterverfahren hinsichtlich erzeugter   │ Quantitative Evaluierung      │ Clusterergebnisse in Tabellen und        │
+│         │ Segmentstrukturen?                        │                               │ Visualisierungen                         │
+├─────────┼──────────────────────────────────────────┼───────────────────────────────┼──────────────────────────────────────────┤
+│ SRQ4    │ Welche Unterschiede gibt es zwischen      │ Vergleichende Clusteranalyse  │ Vergleichende Analyse der                │
+│         │ Ansprechpersonen und Firmen?              │                               │ Clusterergebnisse auf beiden Ebenen      │
+│         │                                           │                               │ mit Vergleichstabellen                   │
+├─────────┼──────────────────────────────────────────┼───────────────────────────────┼──────────────────────────────────────────┤
+│ SRQ5    │ Wie können Clusteranalysen sinnvoll       │ Experteninterview +           │ Qualitative Bewertung durch den          │
+│         │ interpretiert werden?                     │ Qualitative Inhaltsanalyse    │ Geschäftsführer inkl. Einschätzung zu    │
+│         │                                           │                               │ Plausibilität und Nutzbarkeit            │
+└─────────┴──────────────────────────────────────────┴───────────────────────────────┴──────────────────────────────────────────┘
+
+================================================================================
+7. MEILENSTEINPLAN (MILESTONE PLAN)
+================================================================================
+
+  Nr  │ Meilenstein                  │ Geplant  │ Verantwortlich   │ Ist-Datum
+  ────┼──────────────────────────────┼──────────┼──────────────────┼──────────
+  M1  │ Fixierung Themenbereich      │ 27.01    │ Felix Dallinger  │ 27.01
+  M2  │ Eintragung Datenbank         │ 16.02    │ Felix Dallinger  │ 31.01
+  M3  │ Zuteilung Betreuer           │ 20.02    │ Felix Dallinger  │ –
+  M4  │ Quality Gate 1               │ 28.02    │ Felix Dallinger  │ –
+  M5  │ Quality Gate 2               │ 26.04    │ Felix Dallinger  │ –
+  M6  │ BA-Endversion Abgabe         │ 24.05    │ Felix Dallinger  │ –
+  M7  │ Beurteilung durch Betreuer   │ 07.06    │ Felix Dallinger  │ –
+  M8  │ Bachelorprüfung              │ 18.06    │ Felix Dallinger  │ –
+
+================================================================================
+8. PROJEKTBALKENDIAGRAMM (PROJECT BAR CHART)
+================================================================================
+
+  Nr  │ Aufgabe                           │ Dauer (Tage) │ Start      │ Ende
+  ────┼───────────────────────────────────┼──────────────┼────────────┼────────────
+   1  │ Start                             │ 0            │ 2026-01-20 │ 2026-01-20
+   2  │ Themenvorschlag erstellen         │ 26           │ 2026-01-20 │ 2026-02-15
+   3  │ Themenvorschlag akzeptiert        │ 0            │ 2026-02-15 │ 2026-02-15
+   4  │ Thema in die Datenbank eintragen  │ 0            │ 2026-02-16 │ 2026-02-16
+   5  │ Proposal erstellen                │ 12           │ 2026-02-16 │ 2026-02-28
+   6  │ Quality Gate 1                    │ 0            │ 2026-02-28 │ 2026-02-28
+   7  │ Erstellung des ersten Teils der BA│ 55           │ 2026-03-01 │ 2026-04-25
+   8  │ Quality Gate 2                    │ 0            │ 2026-04-26 │ 2026-04-26
+   9  │ Erstellung der restlichen BA      │ 26           │ 2026-04-27 │ 2026-05-23
+  10  │ Abgabe der BA                     │ 0            │ 2026-05-24 │ 2026-05-24
+  11  │ Beurteilung des Betreuers         │ 13           │ 2026-05-25 │ 2026-06-07
+  12  │ Bachelorprüfung                   │ 1            │ 2026-06-18 │ 2026-06-19
+  13  │ Ende                              │ 0            │ 2026-06-20 │ 2026-06-20
+
+================================================================================
+9. GEPLANTE INHALTSSTRUKTUR DER ARBEIT (TABLE OF CONTENTS)
+================================================================================
+
+  - Titel                                                          (1 Seite)
+  - Eigenständigkeitserklärung                                     (1 Seite)
+  - Kurzfassung                                                    (1 Seite)
+  - Inhaltsverzeichnis
+
+  - Einleitung                                                     (5 Seiten)
+      o Motivation
+      o Stand der Technik
+      o Problemstellung
+      o Ergebnisse
+
+  - Methoden                                                      (20 Seiten)
+      o Literaturreview zu Kundensegmentierung
+      o Datenanalyse und Transformation der CRM-Daten
+      o Anwendung der Clusteranalysen
+      o Quantitative Validierung der Clusteranalysen
+      o Vergleich der Cluster zwischen Firmen und Ansprechpartnern
+      o Qualitative Evaluierung
+
+  - Ergebnisse und Diskussion                                     (17 Seiten)
+      o Ergebnisse
+      o Diskussion
+      o Einschränkungen dieser Arbeit
+
+  - Anhang und Verzeichnisse
+
+================================================================================
+10. LITERATUR (LITERATURE)
+================================================================================
+
+Bansal, A., 2023.
+  Optimizing customer segmentation for enhanced recommendation systems through
+  comparative analysis of k-means, hierarchical clustering, and DBSCAN
+  algorithms.
+
+Florek, T.A.S., n.d.
+  Customer Segmentation in B2B markets: Exploring key success factors,
+  methods and barriers encountered.
+
+Hassan, B.A., Tayfor, N.B., Hassan, A.A., Ahmed, A.M., Rashid, T.A.,
+  Abdalla, N.N., 2024.
+  From A-to-Z Review of Clustering Validation Indices.
+  Neurocomputing 601, 128198.
+  https://doi.org/10.1016/j.neucom.2024.128198
+
+Labes, L., n.d.
+  Towards Automated Data Preprocessing for Clustering:
+  Challenges and Future Directions.
+
+Mora Cortez, R., Højbjerg Clarke, A., Freytag, P.V., 2021.
+  B2B market segmentation: A systematic review and research agenda.
+  J. Bus. Res. 126, 415–428.
+  https://doi.org/10.1016/j.jbusres.2020.12.070
+
+Paramita, A.S., Hariguna, T., 2024.
+  Comparison of K-Means and DBSCAN Algorithms for Customer Segmentation
+  in E-commerce.
+  J. Digit. Mark. Digit. Curr. 1, 43–62.
+  https://doi.org/10.47738/jdmdc.v1i1.3
+
+Titus Zira Fate., Dogo Siyani Ezra, D.S.E., Ijandir Isaac Samuel, I.I.S., 2025.
+  Comparative Analysis of Clustering Techniques for Customer Segmentation:
+  Evaluating K-Means, Hierarchical, and DBSCAN Models alongside RFM Frameworks
+  to Enhance Marketing Strategies through Behavioral, Demographic, and
+  Transactional Insights.
+  Int. J. Adv. Eng. Manag. 7, 34–43.
+  https://doi.org/10.35629/5252-07043443
+
+Ziafat, H., Shakeri, M., 2014.
+  Using Data Mining Techniques in Customer Segmentation.
+
+================================================================================
+END OF DOCUMENT
+================================================================================
