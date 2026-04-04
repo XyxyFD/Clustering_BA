@@ -1,0 +1,25 @@
+1. Allgemeines wie Abstract, Problemstellung, literaturverzeichnis etc, mach ich zum schluss
+
+2. Inhalt
+ - 2.1 Allgemeines zu Marketing Segmentierung, CRM
+ - 2.2 Auswahl der Variablen (hab ich schon)
+ - 2.3 Allgemeines zum Clustering und K-means/DBSCAN, etc, auswahl begründen
+
+3. Clustering der Firmen
+ - 3.1 Data Processing
+ - 3.2 Clustering
+ - 3.3 Vergleich der Ergebnisse
+
+4. Clustering der Ansprechpartner
+ - 4.1 Data Processing
+ - 4.2 Clustering mit ergebnissen, silhouette score etc. (diesmal fasse ich das zusammen, weil ich das clustering ja schon abgedeckt habe in 3. und es ja genau gleich abläuft) 
+ - 4.3 Vergleich von Firmenclustern und Ansprechpartnern
+
+5. Evaluierung
+ - Interview Questions präsentieren
+ - Antworten analysieren
+
+6. Conclusion
+
+
+Anhang mit allen files
