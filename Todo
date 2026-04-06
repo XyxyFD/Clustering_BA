@@ -1,15 +1,16 @@
-1. rausfinden wie ich die ansprechpartner processen will
-2. mit claude code data processing machen
-3. clustering mit ansprechpartnern machen
-4. Unternehmensgröße in startfile eintragen
-5. Den Theorieteil für das clustering (Firmen und ansprechpartner)
-6. Ergebnisse
-7. Einleitung
+Ergenisse festlegen
+Fragen festlegen
+Bewertung der Fragen festlegen
+Motivation einfügen
+Problemarea überarbeiten und einfügen
+Inhaltsverzeichnis überarbeiten
 
 
-Die Unternehmensgröße evtl faken wenn ich keinen guten beleg auf regelbasierte ersetzung gibt!!!
+produkte, die nicht gemapped werden in Sonstige 
 
 
 
-was genau sagt jetzt silhouette aus und was der ellbow? hinundwieder widersprechen sich die beiden. 
-richtige Beschriftung
+
+
+
+default werte statt nan literatur gemacht?
