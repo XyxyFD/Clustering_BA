@@ -1,0 +1,171 @@
+[00:00] Dann würde ich sagen, starten wir.
+
+[00:06] Die erste Frage wäre, noch ohne die Klasse anzuschauen, wie würden Sie Ihre Kundenbasisgruppe beschreiben, also welche Art von Kundengruppen haben Sie momentan?
+
+[00:21] Die Kundengruppen, die wichtigsten Unterteilungen, die wir führen, ist einmal die Art des Kunden. Sprich, nutzt der Kunde das, was er bei uns kauft, für seinen eigenen Bedarf? Oder ist er ein Wiederverkäufer, indem er es kauft und dann jemanden Dritten weiterverkauft? Oder ist er eigentlich in beratender Position? Wir nennen das Multiplikator. Das heißt, er kauft nicht, sondern er als Planer, als Architekt kümmert sich um die Abwicklung von Aufträgen und ist ein Multiplikator, weil er das beruflich immer wieder hat.
+
+[01:00] Sie haben jetzt quasi keine Kundengruppen, wo Sie jetzt sagen, die Gruppe kauft besonders für die Spende oder die Gruppe ist von der und der Branche, oder was haben Sie momentan?
+
+[01:10] Wir unterscheiden nach Branchen sehr genau, sehr diffizil, aber wir nutzen die Daten aktuell so noch nicht. Also wir erfassen sie, wir sammeln sie, wir ordnen sie zu, aber wir nutzen es nicht. Wir unterscheiden die Unternehmen auch nach Größe, indem wir die ungefähre Mitarbeiteranzahl angeben, und wir clustern noch nach, in welchem Verhältnis stehen wir zu dem Kunden. Ist der Kunde ein Einmalkunde, sprich ein Käufer, oder ist er ein Kunde mit Potenzial, also kann man mit dem laufend und mehr zusammenarbeiten, und wie gut ist das Verhältnis mit dem Kunden. Ist es ein Kunde, der eigentlich gerne bei uns kauft, oder ein Kunde, der halt bei uns kauft, weil er halt nicht großartig viele andere Alternativen hat, oder halt die Dinge dazwischen.
+
+[02:02] Haben Sie momentan irgendwelche Strategien, wie Sie quasi spezielle Kunden auch ansprechen in Bezug auf Marketing?
+
+[02:14] Leider nein, wir sprechen keine Kunden an, obwohl wir die Daten sehr gut aufarbeiten. Das fehlt uns. Da müssen wir die Kunden, die ganzen Cluster, die wir haben, besser auslagern und uns wirklich immer überlegen, in welcher Form momentan nutzen wir diese ganzen Daten, außer für die Auftragsabwicklung. Dass wir alles haben, aber sehr wenig, um Marketing anzugehen.
+
+[02:41] Okay, passt. Dann zeige ich Ihnen jetzt mal, welche Cluster bis jetzt rausgekommen sind bei der Clusteranalyse. Nur, dass Sie sich auskennen, ich habe hier vier verschiedene Varianten genommen. Das sind einfach mathematische Verfahren, wie diese Cluster gebildet werden. Unterscheiden sich ein bisschen von dem, wie sie gebildet werden. Aber für Sie spielt das so keine Rolle. Ich würde die nacheinander durchgehen, und jeder Cluster hat halt zwischen 8 und 14 unterschiedliche Gruppierungen, und sie sagen mir quasi, okay, also ich zeige ihnen den Cluster und welche Firmen da drinnen sind, und sie sagen quasi, okay, ergibt sich hier irgendein Muster für sie oder nicht.
+
+[03:58] Wenn ich keinen Vergleich mit einem anderen Cluster habe, könnte ich noch keinen Zusammenhang erkennen.
+
+[04:13] Die erste Gruppe, wenn ich bitten darf, dass wir noch einmal zurückgehen. Die erste Gruppe ist sehr stark Öffentlichkeitsfirmen, Unternehmen. Also sprich jetzt Unternehmen aus dem öffentlichen Bereich, Bund, Land, Stadtverwaltungen oder sowas. Institutionelle Kunden würde ich fast sagen, nicht alle, aber relativ gut und rein.
+
+[04:38] Der zweite Cluster, wenn ich bitten darf, dass wir den anschauen. Ist eher Industrie, Industrie, Gewerbe, auch nicht alles. Volkstheater hätte darin natürlich nichts zu tun. Die Firmen aus dem ersten Cluster waren wesentlich größer, diese sind eher kleiner und vielleicht auch deswegen, weil sie immer kleiner sind, auch mehr Gewerbe als große Industrie oder der ganze öffentliche Bereich.
+
+[05:51] Wenn ich nichts erkennen kann, schauen wir uns den nächsten Cluster an.
+
+[06:02] Hier fällt es mir schwer, Zusammenhänge zu erkennen.
+
+[06:14] Vielleicht ist auch das Clusterverfahren schlecht. Die Cluster sind alle von einem Clusterverfahren. Ich habe noch drei andere Clusterverfahren, vielleicht ist es da besser. Es kann sehr gut sein, dass die meisten Cluster keine aussagekräftigen Ergebnisse liefern, aber dann gibt es einen, wo man sagen kann, okay, das sind eher die, die zum Beispiel... Ja, umso mehr wir da in die Details gehen, mischt es sich trotzdem sehr stark: öffentlicher Bereich, halböffentlicher Bereich, Gewerbe, Industrie. Also ich finde das ganz Kleine wie ein Weingut, dann Großkonzern wie Andritz. Also ich kann noch keine Gemeinsamkeit in dieser Clusterung erkennen.
+
+[07:03] Vielleicht irgendwas in Bezug auf welche Produkte Sie gekauft haben?
+
+[07:12] Das könnte sein, aber das kann ich jetzt so aus dem Kopf heraus nicht nachvollziehen.
+
+[07:26] Und nach Umsatz haben wir natürlich auch gefiltert, wie oft die Kunden kaufen.
+
+[07:36] Dieser letzte Cluster, das sind sicherlich die stärksten Kunden, die wir ja auch nochmals selbst im System clustern, über die Firmenstruktur und zusammenfassen. Aber wenn ich mir diese Kunden anschaue, dann sind das natürlich jetzt hier diese 8, die gehören zu den Top 10 oder 15 umsatzstärksten. Das stimmt.
+
+[08:11] Ich kann keine Gemeinsamkeiten oder Unterschiede zwischen den Clustern erkennen.
+
+[08:42] Was glauben Sie, welches Produkt diese Firmen hauptsächlich gekauft haben?
+
+[08:54] Das ist ja alles eher im Garderoben-Spind-Bereich.
+
+[09:18] Ja, das stimmt, also ungefähr 50% von den Sachen, die die Firma gekauft hat, sind im Garderoben-Spind-Bereich.
+
+[09:48] Es ist eine hohe Anteil an öffentlichen Trägern, aber es ist ja generell bei uns der Anteil an öffentlichen und halböffentlichen recht hoch. Also kann ich nicht sagen, ob das da überdurchschnittlich öffentliche Kunden beinhaltet.
+
+[10:26] Ja, vom Standort her, da habe ich die Steiermark, da habe ich Wien, da habe ich Oberösterreich, da habe ich Salzburg, da habe ich alles. Also was theoretisch hier wäre, ist, dass hier halt auch 60% Garderoben sind.
+
+[10:49] Ja, sorry, das hat nur 34% Garderoben gehabt, aber da war es ein sehr Garderoben-lastiger Cluster und auch sehr in der Branche ZG7.
+
+[11:25] Fangen wir mal hier mit dem an, wenn Sie hier sagen, irgendwas in Bezug auf Branche, Produkte, Region oder ähnliches, Kaufverhalten.
+
+[11:41] Da ist sehr viel Hotel, Freizeit, Sport. Da haben wir Heilthermen, da haben wir Hotels, da haben wir Trainingszentren. Sehr viel Freizeit, Tourismus, Sport finde ich in diesem Cluster hier.
+
+[13:11] Ich hätte nicht gedacht, dass der Anteil an Spinden recht hoch ist, aber wenn ich genauer hinschaue, sehe ich viele gute Regalkunden oder Werkstättenkunden auch.
+
+[13:30] Ja, aber grundsätzlich haben sie: Garderoben ist da 63% und Regale 24%. Also die Garderoben, stimmt schon, dass das da sehr auffällig ist.
+
+[13:43] Ansonsten bei dem Cluster wäre hier auch eine Gruppe, die einen relativ hohen Umsatz hat im Vergleich zu anderen. Würden Sie das erkennen? Also sind das Kunden, nicht die Top-Top-Kunden, aber schon Kunden, die überdurchschnittlich kaufen.
+
+[14:11] Vielleicht nicht hoch, aber häufig?
+
+[14:18] Ja, häufiger. Hoch würde ich nicht sagen, sondern eher welche, die häufiger kaufen, kleinere Mengen.
+
+[14:26] Ja, das sieht man an der Kaufhäufigkeit, das kommt gut.
+
+[15:41] Und wir gehen mal hoch. Da unten, Branche: Lagerhäuser, Logistik.
+
+[16:09] Jetzt kann ich den Einzelhandel und Großhandel plötzlich erkennen und auch den Transport. Jetzt kann ich das erkennen. Natürlich beginnt mit der Post, dass der Logistiker dahinter steckt, und ein starker Anteil an Einzelhandel und Großhandel. Jetzt, wo wir das aufgelöst haben, kann ich das erkennen. Sehr viele Speditionen, sehr viele Großlogistiker, und vielleicht ein bisschen, weil man die Logistik jetzt nicht so zusammengefasst hätte, mit dem Einzelhandel schon, mit dem Großhandel aber nicht mit dem Einzelhandel. Großhändler sind natürlich sehr logistiklastig, weil sie große Lagerhallen haben müssen, um ihre Waren zu lagern und zu verteilen. Aber da wir ja nicht so viel im Großhandel tätig sind, weil das ja hauptsächlich ein Großpalettenregal beschäftigt, in dem wir ja nicht so sind, sind sehr viele jetzt im Einzelhandel.
+
+[17:49] Gewerbe, das ist so, wo die Arbeiten im Haus gemacht werden. Wo der erste ein reiner Händler ist. Aber sonst ist es sehr viel so Gewerbe, die auch Lager halten und eine Werkstätte im Haus haben. Das ist glaube ich Zielgruppe 3 oder 4, wenn wir in diese Richtung denken wollen.
+
+[18:34] Das ist öffentlich.
+
+[18:46] Sehr viel Bildung.
+
+[19:01] Sehr viel Bildung. Würden Sie sagen, das sind eher gute oder schlechte Kunden?
+
+[19:16] Da kann ich nichts erkennen. Ich kann nicht sagen, okay, die sind jetzt nicht so gute Kunden oder gute Kunden im Bezug auf den Umsatz, den man momentan erzielen würde. Wobei das man ja oft auch nicht sehen kann, weil ja nicht immer die Zuordnung des Umsatzes auf den Kunden hin ist, sondern oft das Übergeordnete gibt, dann der Übergeordnete am Ende des Tages die Rechnung bekommt. Also sprich, es wird viele ÖAMTC-Stützpunkte geben, die ganz gute Kunden sind, aber die Rechnung geht immer an den ÖAMTC.
+
+[20:32] Klasse 5 wäre tatsächlich eher niedrig sogar vom Umsatz.
+
+[20:52] Große Angebote gelegt. Große Angebote gelegt, obwohl teilweise auch nur einmal Angebote. Also nicht unbedingt Vielfachkäufer, aber es werden relativ große Angebote gelegt. Und auch abgewickelt.
+
+[24:13] Dann gibt es kurz eins zurück und schauen wir mal, wie Ansprechpartner aussehen. Also ich habe das jetzt mal nur auf Firmenebene gemacht. Aber ich habe mindestens gleich auch Ansprechpartner, auch wieder nach denselben Kriterien grundsätzlich. Ansprechpartner muss man dazu sagen, es sind immer einiges mehr. Also die Cluster sind noch größer und es sind noch mehr Cluster. Automatisch.
+
+[25:40] Das ist jetzt Wiederverkäufer.
+
+[26:09] B-Systems, Wiederverkäufer.
+
+[26:33] Das ist das Einzige, was natürlich reinpasst. Und das ist natürlich die Ansprechpartner des stärksten Kunden, sprich des größten Wiederverkaufskunden.
+
+[27:29] Wieder Wiederverkäufer. Wiederverkäufer. Wiederverkäufer, Multiplikator.
+
+[29:26] Was wäre das hier zum Beispiel gewesen? Welche Personen hätten gedacht, wo hätten Sie gedacht, okay, das wäre jetzt sicher sowas gewesen, und dann welche Person hätte dann das wieder aus dem Gedanken rausgebracht?
+
+[29:42] Da haben wir Krankenhäuser. Da haben wir wieder diesen Kontakt von diesem EPS, keine Ahnung was der überhaupt da drin hat. Der hat da nur ein Werkzeug eingerichtet. Einmalig. Nein, ich kann das nicht zusammenführen.
+
+[30:39] Das sind Selbsteinrichter, auch Wiederverkäufer-Einrichter. Das sind Tischler, Laborbauer, Shopeinrichter. Wahrscheinlich eher wie ein Wiederverkäufer, ein Generalunternehmer. Das sind wieder Verkäufer.
+
+[31:03] Das ist der größte Anteil aus der Steiermark.
+
+[32:10] Das ist so Beherbergung, Kultur, Sport.
+
+[32:40] Gesundheit, Gesundheit, Soziales.
+
+[33:03] So bei Ansprechpartnern schauen Sie sehr auf die Branche, aber so heraus können Sie jetzt nicht auf einen Blick erkennen, okay, die kaufen jetzt eher viele Spinde oder sind besonders gute Kunden, die kaufen besonders viel. Oder fällt Ihnen das bei den Ansprechpartnern jetzt nicht so auf?
+
+[36:15] Industrie, mittlere Größe, aber Umsatz eher im unteren Bereich.
+
+[37:10] Schwere Industrie.
+
+[37:48] Einkäufer. Einkäufer und Beschaffer.
+
+[39:01] Management aus dem Unternehmen? Ja, das auf jeden Fall. Facility Management ist auch so. Und auch Technik und Produktion.
+
+[39:20] Aber welches Produkt passt da am besten dazu? Ich würde eher ein Produkt bevorzugen, das relativ stark und für ein Unternehmen geeignet ist. Aber es ist ein kleines Lager und das Produkt wäre besser. Ja, es mischt sich durch, aber fast wie ein Regal. Nein, nein, ja, es ist ein bisschen flexibler und zeigt auch ein bisschen von der Werkstätte. Es ist schwer zu sagen, weil die meisten unserer Aufträge Universalaufträge sind, die alle drei oder vier Gruppen abdecken, die wir bedienen. Wenn wir Regale verkaufen, wenn wir Werkstätten verkaufen, kaufen wir das Regal-Werkstatt-Spind als Einheit, also als Einzelverkäufe. Das heißt, meist nur Spinde, aber dann bei den großen Projekten, die wir machen, dann alles zusammen.
+
+[41:58] Okay, das erklärt, warum Spinde so dominant sind. Das stimmt. Die sind immer ziemlich dominant. Ja.
+
+[42:13] Das interessiert mich nicht. Egal? Ja. Ich würde Regale sagen. Ja, da sind schon Regale drin, aber es ist noch nicht abgeschlossen.
+
+[42:49] Vielen Dank. Das ist ja auch die große Frage, wie gut es ist, jemanden zu haben, der das Produkt kauft. Wenn jemand anruft, ist das schon mal das Erste. Was glauben Sie, ist das Wichtigste? Die Tatsache, dass man ein Käufer ist. Das stimmt. Datenqualität natürlich, damit man besser lesen kann, da müsste man noch nachbessern. Ja, das wäre eine Schlüsselfrage.
+
+[43:19] Ich habe jetzt den Cluster auf zwei verschiedene Arten gezeigt. Würden Sie lieber auf der Ansprechpartner-Ebene ansetzen, was das Marketing-Cluster angeht, oder auf der Firmenebene?
+
+[43:45] Es ist sicher für das Marketing eine sehr wesentliche Bedeutung und wäre, wenn man die Zusammenhänge wirklich gut herstellt und vielleicht auch nochmal überarbeitet, was man wahrscheinlich ganz gut machen könnte: dass man erkennt, welche Personen sehr oft und sehr häufig bei Verkaufsgelegenheiten dabei sind.
+
+[44:08] Ja, ich glaube, das ist sicher eine sehr starke Ansprechpartner-Information, die wichtig ist. Die Firmen sind sicher wichtig in Bezug auf die Größe. Je größer das Unternehmen, desto mehr Mitarbeiter es beschäftigt, desto mehr brauchen sie Sozialeinrichtungen. Sozialeinrichtungen sind auch eine sehr langfristige Investitionsgruppe. Man muss viele Abteilungen haben, viele Mitarbeiter, viele Ausgaben, viele Standorte, oder eine Universität, die viele Räume einrichten muss.
+
+[44:45] Die Branche ist sicher wichtig, aber auch die Person, wie oft sie bei einer Verkaufsgelegenheit dabei ist.
+
+[45:06] Ja, für die Branche und das Produkt und möglicherweise auch Kombinationen bestimmter Dinge. So dass man sagt, ja, mit dieser Strategie gehe ich lieber gegen, ich weiß nicht, mittelgroße Unternehmen aus der Industrie, die mehr kaufen. Mittelgroße Unternehmen. Und das ist nur ein Beispiel. Und das andere, dass man eher kleinere Gruppen gezielt anspricht.
+
+[45:35] Mittelgroße Unternehmen sind fast gar nicht vermarktbar, weil sie ein sehr niedriges Niveau an Geschäft sind. Wenn jemand 20, 30, 40 Mitarbeiter beschäftigt, wird er, außer er ist ein Multiplikator oder ein Wiederverkäufer, nicht viel einrichten.
+
+[45:57] Weil wenn die Werkstätte einmal eingerichtet ist, hält sie 30 Jahre. Wenn der Spind einmal aufgestellt ist, hält er 30, 40 Jahre. Das heißt, wir brauchen in erster Linie große Unternehmen, institutionelle Unternehmen, die viele, viele Abteilungen haben.
+
+[46:13] Wir brauchen Multiplikatoren, die immer wieder bei Bauprojekten eingebunden sind. Der Multiplikator kann auch die kleinen und mittleren gut bedienen, weil er als Planer, als Stratege, als Architekt, als Verwalter hineingezogen wird. Aber das einzelne, kleine, mittlere Wartungsprojekt ist nicht, fast nicht vermarktbar.
+
+[46:43] Und dann: wer bei den größeren Unternehmen, egal ob Wiederverkäufer oder Multiplikatoren oder ob sie es selbst nutzen, wirklich das Sagen hat, wer wirklich den Kontakt mit uns hat. Manchmal ist es der Einkäufer, manchmal ist es das Facility Management, und sehr oft ist es auch dieser Bereich der Projektentwicklung. Also Hauseigentümer, Projektentwicklung.
+
+[47:27] Mit Ihren Clustern, die Sie gezeigt haben: Ist irgendeiner davon in Ihrem Kopf geblieben, wo Sie sagen, der war nützlich für Sie?
+
+[47:44] Nein, das Einzige, woran ich gedacht habe, ist: wenn wir unsere Daten wirklich besser hätten, würden wir wahrscheinlich positive Überraschungen aus den Clustern ziehen und sagen: Ah, da ist ein Zusammenhang, den ich nicht erwartet hätte, und den würden wir dann für eine Marketingmaßnahme berücksichtigen.
+
+[48:30] Ich glaube schon: wenn die Daten besser wären, wenn die Branchen besser gepflegt wären, wenn die Funktionen der Ansprechpartner besser gepflegt wären, wenn der Unterschied zwischen Käufern und Kunden mit höherem Potenzial besser wäre...
+
+[48:48] Aber glauben Sie, dass die Daten im CRM-System momentan nicht gut genug gepflegt sind, um die Zusammenhänge überhaupt erkennen zu können? Oder glauben Sie, es gibt vielleicht sogar Zusammenhänge hier, die Sie jetzt nicht sehen?
+
+[49:07] Ich glaube, die Daten sollten besser gepflegt sein, damit man die Zusammenhänge erkennen kann. Und dann käme man plötzlich auf die Überraschung und sagt, schauen Sie, die und die Branche oder diese Funktionen, die kümmern sich hauptsächlich um das und das.
+
+[49:26] Es ist natürlich interessant zu wissen: wenn es heute ein Garderoben-Spind-Projekt gibt, wer in einem Unternehmen, in einem größeren Unternehmen, derjenige ist, der es macht, dass wirklich etwas passiert. Ist es die eigene Projektentwicklung, ist es die Geschäftsführung, ist es das Business-Management oder ist es das Facility Management?
+
+[49:50] Die Geschäftsführung macht wahrscheinlich eher kleinere Dinge. Das Projektmanagement macht größere Bauarbeiten. Das Business-Management, wenn es wirklich eine große strategische Entscheidung gibt.
+
+[50:04] Ja. Gab es irgendwelche Informationen, die im Cluster gefehlt haben und die Ihnen wichtig gewesen wären?
+
+[50:11] Ich würde sagen, wenn der Cluster nicht klar genug ist, weil die Zuordnungen nicht immer so gut sind.
+
+[50:25] Okay, haben Sie dann einen konkreten Mehrwert, den die Klassen auf Firmen- oder Ansprechpartnerebene haben? Etwas, wo Sie sagen, okay, das ist gut, das könnte man noch anschauen, oder ich hätte das nicht gedacht.
+
+[50:42] Ja, der konkreteste Mehrwert ist sicher, dass man mehr darüber nachdenken sollte. Und ich glaube, ein sehr guter Mehrwert wäre, wenn die Daten gut wären: dass man wirklich plötzlich Zusammenhänge herstellt oder erkennt, was man sonst nicht erkannt hätte, und sagt: okay, ich kann diesen Weg auch nutzen, um meine Aktivitäten mit Marketing zu gestalten.
+
+[51:17] Man kann gar nicht anders, als zu sagen: welche Art von Unternehmen hat welches Potenzial, welche Ansprechpartner, was ist die Aufgabe der Ansprechpartner, die wirklich das Sagen haben. Es gibt sehr viele einzelne Ansprechpartner bei großen Kunden, aber es gibt nur einen oder zwei in diesem Bereich, die wirklich den Hut für das ganze Thema auf haben. Und dann gibt es viele Mitarbeiter, Mitentscheider, die in dieses Projekt involviert sind, zu denen wir später keinen Kontakt mehr haben werden. Weil wir auch Projektabwickler sind, weil wir keine Laufwaren, keine Verbrauchsmaterialien liefern, weil wir keine Werkzeuge oder Materialien liefern, die verbraucht werden, sondern weil wir auch Projektabwickler sind.
+
+[52:23] Okay, alles klar.
+
+[52:28] Ja, das waren alle Fragen.
+
+[52:33] Das heißt, ich stimme Ihnen zu.

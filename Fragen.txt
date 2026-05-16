@@ -1,0 +1,20 @@
+Block A – Einstieg & aktueller Umgang mit Kunden
+A1	Wie würden Sie die Kundenbasis grob beschreiben? Gibt es Kundengruppen, die Sie gedanklich bereits unterscheiden – zum Beispiel nach Branche, Größe oder Kaufverhalten?
+A2	Wie gehen Sie aktuell vor, wenn Sie entscheiden, welche Kunden Sie stärker bearbeiten oder gezielt ansprechen?
+
+Block B – Einordnung der Cluster
+B1	Ich zeige Ihnen jetzt die Cluster der Firmenanalyse. [Profilkarten vorlegen] Können Sie mir sagen, welche dieser Gruppen für Sie inhaltlich nachvollziehbar sind – also ob die Firmen darin Ihrer Meinung nach irgendetwas gemeinsam haben?
+B2	Bei den Clustern, die Sie nachvollziehen können: Erkennen Sie einzelne Firmen oder Typen von Firmen darin wieder, die Ihrer Einschätzung nach gut in diese Gruppe passen? Und gibt es Firmen, die Sie überraschen oder die Ihrer Meinung nach nicht dazugehören, oder bei denen Sie es nicht einschätzen können?
+
+Block C – Potenzial & Handlungsrelevanz
+C1	Mit welchen unterschiedlichen Methoden würden Sie die verschiedenen Cluster, die Sie als sinnvoll identifiziert haben, bearbeiten?
+C2	Wenn Sie sich die Cluster ansehen: Bei welchen Gruppen sehen Sie das größte Potential für eine Umsatzsteigerung durch gezielte Marketing-Kampagnen?
+C3	Würden Sie eher auf der Firmenebene oder auf der Ansprechpartner-Ebene ansetzen, wenn Sie Marketing- oder Vertriebsmaßnahmen planen würden?
+
+Block D – Merkmale & Datenbasis
+D1	Die Cluster basieren auf Merkmalen wie Umsatz, Kaufhäufigkeit, letzter Kontakt, Produktkategorien, Branche und Unternehmensgröße. Welche davon finden Sie für den Vertriebsalltag besonders aussagekräftig – und welche würden Sie eher weglassen?
+D2	Welche Informationen über Kunden, die hier nicht enthalten sind, würden Ihrer Meinung nach die Einteilung deutlich verbessern?
+
+Block E – Abschluss & Gesamtbewertung
+E1	Wenn Sie die gesamte Analyse überblicken: Was ist für Sie der konkrete Mehrwert?
+E2	Welche Voraussetzungen bräuchte es, damit so eine Segmentierung im Unternehmen tatsächlich regelmäßig eingesetzt werden kann?

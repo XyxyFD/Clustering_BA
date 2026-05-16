@@ -1,0 +1,210 @@
+Transkript Experteninterview mit dem Geschäftsführer
+(Pseudonymisiert)
+
+[00:00] Dann würde ich sagen, starten wir. Die erste Frage wäre, noch ohne die Cluster anzuschauen, wie würden Sie Ihre Kundenbasis grob beschreiben, also welche Art von Kundengruppen haben Sie momentan?
+
+[00:21] Die Kundengruppen, die wichtigsten Unterteilungen die wir führen, ist einmal die Art des Kunden. Sprich: Nutzt der Kunde das, was er bei uns kauft, für seinen eigenen Bedarf? Oder ist er ein Wiederverkäufer, indem er es kauft und dann jemanden Dritten weiterverkauft? Oder ist er eigentlich in beratender Position? Wir nennen das Multiplikator. Das heißt, er kauft nicht selbst, sondern er kümmert sich als Planer oder Architekt um die Abwicklung von Aufträgen und ist ein Multiplikator, weil er das beruflich immer wieder hat.
+
+[01:00] Sie haben jetzt quasi keine Kundengruppen, wo Sie sagen, die Gruppe kauft besonders für den und den Zweck, oder die Gruppe ist von der und der Branche?
+
+[01:10] Wir unterscheiden nach Branchen sehr genau, sehr diffizil, aber wir nutzen die Daten aktuell so noch nicht. Wir erfassen sie, wir sammeln sie, wir ordnen sie zu, aber wir nutzen es nicht aktiv. Wir unterscheiden die Unternehmen auch nach Größe, indem wir die ungefähre Mitarbeiteranzahl angeben. Und wir clustern noch danach, in welchem Verhältnis wir zu dem Kunden stehen: Ist der Kunde ein Einmalkunde, sprich ein reiner Käufer? Oder ist er ein Kunde mit Potenzial, also kann man mit dem laufend und mehr zusammenarbeiten? Und wie gut ist das Verhältnis mit dem Kunden? Ist es einer, der gerne bei uns kauft, oder einer, der bei uns kauft, weil er halt nicht großartig viele andere Alternativen hat, oder halt die Dinge dazwischen.
+
+[02:06] Haben Sie momentan irgendwelche Strategien, wie Sie spezielle Kunden auch ansprechen in Bezug auf Marketing?
+
+[02:14] Leider nein, wir sprechen Kunden nicht gezielt an, obwohl wir die Daten sehr gut aufarbeiten. Das fehlt uns. Da müssen wir die Kunden, die ganzen Cluster die wir haben, besser auslagern und uns wirklich immer überlegen, in welcher Form wir diese Daten nutzen. Momentan tun wir das außer für die Auftragsabwicklung sehr wenig.
+
+[02:41] Okay, passt. Dann zeige ich Ihnen jetzt mal, welche Cluster bis jetzt rausgekommen sind bei der Clusteranalyse. Ich habe zwei verschiedene Verfahren genommen, K-Means und HDBSCAN. Ich würde die nacheinander durchgehen, und Sie sagen mir: Ergibt sich hier irgendein Muster für Sie, oder nicht?
+
+[03:58] Wenn ich keinen Vergleich mit einem anderen Cluster habe, fällt es mir noch schwer, Zusammenhänge zu erkennen.
+
+[04:13] Die erste Gruppe ist sehr stark Unternehmen aus dem öffentlichen Bereich, also Bund, Land, Stadtverwaltungen oder sowas. Institutionelle Kunden würde ich fast sagen, nicht alle, aber relativ gut und rein erkennbar.
+
+[04:38] Der zweite Cluster ist eher Industrie und Gewerbe, auch wenn nicht alles hineinpasst. Die Firmen aus dem ersten Cluster waren wesentlich größer, diese sind eher kleiner und vielleicht auch deswegen mehr im gewerblichen Bereich als in der großen Industrie oder dem ganz öffentlichen Bereich.
+
+[05:51] Und hier?
+
+[05:55] Nein, da erkenne ich nichts. Zu gemischt. Umso mehr wir in die Details gehen, mischt es sich trotzdem sehr stark: öffentlicher Bereich, halböffentlicher Bereich, Gewerbe, Industrie. Von ganz kleinen Betrieben wie einem Weingut bis zu Großkonzernen. Da kann ich keine Gemeinsamkeit erkennen.
+
+[06:50] Was ist mit dem da?
+
+[06:53] Auch nicht.
+
+[07:03] Vielleicht irgendwas in Bezug auf welche Produkte die Firmen gekauft haben?
+
+[07:12] Das könnte sein, aber das kann ich jetzt so aus dem Kopf heraus nicht sagen. Ich habe ja nicht bei jeder Firma im Kopf, was die bei uns gekauft hat. Das müsste ich dann schon im System nachschauen.
+
+[07:26] Richtig, und nach Umsatz haben wir natürlich auch gefiltert, wie oft die Kunden kaufen.
+
+[07:36] Dieser letzte K-Means-Cluster, das sind sicherlich die stärksten Kunden, die wir auch selbst im System über die Firmenstruktur zusammenfassen. Wenn ich mir diese Firmen anschaue, gehören die tatsächlich zu den Top-10 oder Top-15 nach Umsatz. Das stimmt.
+
+[08:11] Insgesamt kann ich bei den meisten K-Means-Clustern keine klaren Gemeinsamkeiten erkennen. Ein paar sind plausibel, aber viele bleiben für mich unklar.
+
+[08:42] Was glauben Sie, welches Produkt diese Firmen hauptsächlich gekauft haben?
+
+[08:54] Das ist ja alles eher im Garderoben-Spind-Bereich, würde ich sagen. Aber wie gesagt, ich habe nicht bei jeder Firma im Kopf, was genau die bei uns bestellt hat. Da bin ich auf die Daten angewiesen.
+
+[11:11] Dann gehen wir jetzt zum HDBSCAN-Verfahren. Was erkennen Sie hier?
+
+[11:18] Nein, auch hier nicht.
+
+[11:25] Und hier?
+
+[11:41] Da ist sehr viel Hotel, Freizeit, Sport. Da haben wir Heilthermen, Hotels, Trainingszentren. Sehr viel Freizeit, Tourismus, Sport finde ich in diesem Cluster.
+
+[12:30] Der nächste?
+
+[12:33] Nein, da tu ich mir schwer. Keine offensichtliche Gemeinsamkeit.
+
+[13:11] Ich hätte nicht gedacht, dass der Anteil an Spinden so hoch ist, aber ich sehe auch viele gute Regal- und Werkstättenkunden darin.
+
+[13:43] Bei diesem Cluster würde ich sagen: Das sind nicht die Top-Top-Kunden, aber Kunden, die überdurchschnittlich kaufen. Eher welche, die häufiger kaufen und kleinere Mengen abnehmen. Das sieht man an der Kauffrequenz, das kommt gut heraus.
+
+[14:50] Hier?
+
+[14:52] Nein.
+
+[15:10] Und der da?
+
+[15:12] Auch nicht. Da erkenne ich nichts.
+
+[15:41] Da unten, Branche: Lagerhäuser, Logistik.
+
+[16:09] Jetzt kann ich den Einzelhandel und Großhandel plötzlich erkennen, und auch den Transport. Mit der Post als Ausgangspunkt sieht man, dass Logistiker dahinterstecken, und ein starker Anteil an Einzelhandel und Großhandel. Jetzt, wo wir das aufgelöst haben, kann ich das erkennen. Sehr viele Speditionen, sehr viele Großlogistiker. Großhändler sind natürlich sehr logistiklastig, weil sie große Lagerhallen brauchen, um ihre Waren zu lagern und zu verteilen. Und da wir nicht so viel im Großhandel tätig sind, weil das ja hauptsächlich ein Großpalettenregal beschäftigt, sind viele dieser Kunden im Einzelhandel angesiedelt.
+
+[17:49] Das ist Gewerbe, so Betriebe, wo die Arbeiten im Haus gemacht werden, die auch Lager halten und eine Werkstätte im Haus haben. Das ist ungefähr Zielgruppe 3 oder 4, wenn wir in diese Richtung denken.
+
+[18:34] Das ist öffentlich.
+
+[18:46] Sehr viel Bildung. Das passt.
+
+[19:16] Ob das jetzt gute oder schlechte Kunden sind, da kann ich nichts erkennen. Ich kann nicht sagen, die sind jetzt nicht so gute Kunden oder gute Kunden im Bezug auf den Umsatz.
+
+[19:40] Und hier?
+
+[19:43] Nein, da sehe ich nichts.
+
+[20:52] Dieser Cluster hat auffällig große Angebote, aber die Firmen sind nicht unbedingt Vielfachkäufer. Es werden relativ große Angebote gelegt und auch abgewickelt, aber manchmal auch nur einmal. Eine besonders dominante Branche erkenne ich hier aber nicht.
+
+[21:20] Noch einer?
+
+[21:22] Nein, auch nicht.
+
+[24:13] Gut, dann schauen wir uns an, wie die Ansprechpartner-Cluster aussehen. Ich habe das auf Ansprechpartnerebene mit denselben Verfahren gemacht. Ansprechpartner muss man dazu sagen, es sind immer einiges mehr, also die Cluster sind noch größer und es sind noch mehr Cluster.
+
+[24:50] Was erkennen Sie hier?
+
+[24:53] Nein, da tu ich mir schwer. Keine klare Gruppe erkennbar.
+
+[25:10] Und hier?
+
+[25:13] Auch nicht.
+
+[25:40] Das hier ist klar Wiederverkäufer. B-Systems ist ein Wiederverkäufer, das passt. Das sind natürlich die Ansprechpartner des stärksten Wiederverkaufskunden.
+
+[26:30] Der nächste?
+
+[26:33] Nein, da erkenne ich nichts Eindeutiges.
+
+[27:29] Hier auch wieder Wiederverkäufer, Wiederverkäufer-Multiplikator. Das ist gut erkennbar.
+
+[28:10] Was ist mit dem?
+
+[28:12] Nein, auch hier nicht.
+
+[28:29] Hier glaubt man mal was zu erkennen, aber dann gibt es Personen drin, die gar nicht dazupassen.
+
+[29:42] Da haben wir Krankenhäuser. Da haben wir wieder diesen Kontakt von diesem EPS, keine Ahnung was der überhaupt da drin hat. Der hat bei uns einmalig ein Werkzeug eingerichtet. Das kann ich nicht zusammenführen.
+
+[30:05] Dann wechseln wir zum HDBSCAN bei den Ansprechpartnern. Erkennen Sie hier irgendwas?
+
+[30:10] Nein, auch nicht.
+
+[30:39] Das sind Selbsteinrichter, also Wiederverkäufer-Einrichter. Das sind Tischlereien, Laborbauer, Shopeinrichter. Wahrscheinlich eher wie ein Wiederverkäufer, ein Generalunternehmer. Das ist ein nachvollziehbarer Cluster.
+
+[31:25] Und der nächste?
+
+[31:27] Nein.
+
+[31:50] Hier?
+
+[31:52] Auch nicht.
+
+[32:10] Das ist so Beherbergung, Kultur, Sport.
+
+[32:40] Gesundheit, Soziales.
+
+[33:03] Bei den Ansprechpartnern schauen Sie sehr auf die Branche, aber auf einen Blick können Sie nicht erkennen, okay, die kaufen jetzt eher viele Spinde oder sind besonders gute Kunden, oder?
+
+[33:33] Nein, das fällt bei den Ansprechpartnern so nicht auf. Die Branche lässt sich manchmal erkennen, aber das Kaufverhalten oder der Kundenwert ist auf Anhieb schwerer abzulesen als auf Firmenebene.
+
+[34:05] Der nächste hier?
+
+[34:07] Nein, da erkenne ich auch nichts.
+
+[34:40] Und hier?
+
+[34:42] Auch nicht.
+
+[35:20] Hier?
+
+[35:22] Nein.
+
+[36:10] Industrie, mittlere Größe, aber Umsatz eher im unteren Bereich.
+
+[37:10] Schwere Industrie.
+
+[37:40] Fällt Ihnen da abteilungsmäßig irgendwas auf?
+
+[37:48] Ja, Einkäufer und Beschaffer. Das ist eine klare Abteilungszugehörigkeit.
+
+[38:30] Noch einen?
+
+[38:33] Nein, da sehe ich nichts.
+
+[39:01] Management aus dem Unternehmen, Facility Management, und auch Technik und Produktion. Das sind die verschiedenen Entscheider-Typen, die bei uns anfragen.
+
+[39:40] Der letzte?
+
+[39:43] Nein, auch nicht. Da kann ich keine Gemeinsamkeit erkennen.
+
+[41:28] Es ist ein bisschen schwer zu sagen, weil die meisten unserer Aufträge Universalaufträge sind, die alle drei oder vier Produktgruppen abdecken, die wir bedienen. Bei Einzelverkäufen sind es meist nur Spinde, aber bei den großen Projekten die wir machen, dann alles zusammen. Das erklärt, warum Spinde so dominant sind.
+
+[43:03] Die Tatsache, dass man überhaupt ein Käufer ist, ist das Erste. Datenqualität natürlich, damit man besser lesen kann, da müsste man noch nachbessern. Das wäre eine Schlüsselfrage.
+
+[43:19] Ich habe Ihnen jetzt die Cluster auf Firmen- und auf Ansprechpartnerebene gezeigt. Würden Sie eher auf der Firmenebene oder auf der Ansprechpartnerebene ansetzen, wenn Sie Marketing- oder Vertriebsmaßnahmen planen würden?
+
+[43:45] Beides ist wichtig, aber mit unterschiedlichem Fokus. Auf der Ansprechpartnerebene wäre es sicher sehr wertvoll, wenn man die Zusammenhänge gut aufgearbeitet hat, dass man erkennt, welche Personen sehr oft und sehr häufig bei Verkaufschancen dabei sind, und wie man diese gezielt ansprechen kann. Das ist sicher eine sehr starke Information.
+
+[44:14] Die Firmen sind sicher wichtig in Bezug auf die Größe. Je größer das Unternehmen, desto mehr Mitarbeiter es beschäftigt, desto mehr brauchen sie Sozialeinrichtungen. Das ist auch eine sehr langfristige Investitionsgruppe, eine Universität die viele Räume einrichten muss, oder ein Unternehmen mit vielen Standorten. Die Branche ist dabei sicher auch wichtig, aber auch die Person, wie oft sie bei einer Verkaufschance dabei ist.
+
+[45:06] Zum Beispiel könnte man sich überlegen: Für Cluster wie den Hotel- und Freizeitbereich, wo Garderoben klar dominieren, könnte man branchenspezifische Kataloge schicken oder gezielte Angebote machen, die auf diesen Produktfokus eingehen. Das würde es ermöglichen, Firmen aus ähnlichen Branchen mit passendem Produktfokus gebündelt anzusprechen.
+
+[45:35] Mittelgroße Unternehmen sind für uns fast gar nicht vermarktbar, weil sie ein sehr niedriges Niveau an Geschäft haben. Wenn jemand 20, 30, 40 Mitarbeiter beschäftigt, wird er, außer er ist ein Multiplikator oder ein Wiederverkäufer, nicht viel einrichten. Wenn die Werkstätte einmal eingerichtet ist, hält sie 30 Jahre. Wenn der Spind einmal aufgestellt ist, hält er 30, 40 Jahre. Das heißt, wir brauchen in erster Linie große Unternehmen und institutionelle Unternehmen, die viele Abteilungen haben, sowie Multiplikatoren, die immer wieder in Bauprojekte eingebunden sind.
+
+[46:13] Der Multiplikator kann auch die kleinen und mittleren gut bedienen, weil er als Planer, Architekt oder Verwalter hineingezogen wird. Aber das einzelne kleine oder mittlere Einzelprojekt ist für uns fast nicht vermarktbar.
+
+[46:43] Und dann ist bei den größeren Unternehmen entscheidend, wer wirklich das Sagen hat und wer wirklich den Kontakt mit uns hält. Manchmal ist es der Einkäufer, manchmal das Facility Management, und sehr oft auch die Projektentwicklung.
+
+[47:27] Mit den Clustern, die ich Ihnen gezeigt habe: Ist irgendeiner davon in Ihrem Kopf geblieben, wo Sie sagen, der war nützlich für Sie?
+
+[47:44] Was ich mitnehme, ist der Gedanke: Wenn wir unsere Daten wirklich besser hätten, würden wir wahrscheinlich positive Überraschungen aus den Clustern ziehen und sagen, ah, da ist ein Zusammenhang, den ich nicht erwartet hätte, und den würden wir dann für eine Marketingmaßnahme berücksichtigen.
+
+[48:30] Ich glaube schon, wenn die Daten besser wären, wenn die Branchen besser gepflegt wären, wenn die Funktionen der Ansprechpartner besser erfasst wären, wenn der Unterschied zwischen Käufern und Kunden mit höherem Potenzial klarer herausgearbeitet wäre.
+
+[48:48] Glauben Sie, dass die Daten im CRM-System momentan nicht gut genug gepflegt sind, um die Zusammenhänge überhaupt erkennen zu können?
+
+[48:59] Ja, definitiv. Ich glaube, die Daten sollten besser gepflegt sein, damit man die Zusammenhänge erkennen kann. Auch die Firmengröße zum Beispiel ist ein Merkmal, das dringend besser gepflegt werden müsste, da sind die Angaben im CRM nicht immer verlässlich. Genauso die Funktionen der Ansprechpartner. Wenn die Zuordnungen im CRM nicht sauber sind, kann der Cluster nicht klar sein. Das ist das eigentliche Problem, nicht das Verfahren an sich, sondern die Qualität der Daten, auf denen es arbeitet.
+
+[49:26] Es ist natürlich interessant zu wissen: Wenn es heute ein Garderoben-Spind-Projekt gibt, wer in einem größeren Unternehmen ist derjenige, der wirklich dafür sorgt, dass etwas passiert? Ist es die eigene Projektentwicklung, ist es die Geschäftsführung, ist es das Business-Management oder ist es das Facility Management? Das Facility Management macht wahrscheinlich eher operative Dinge, das Projektmanagement größere Bauarbeiten, und das Business-Management, wenn es wirklich eine große strategische Entscheidung gibt.
+
+[50:25] Haben Sie einen konkreten Mehrwert, den die Cluster auf Firmen- oder Ansprechpartnerebene haben? Etwas, wo Sie sagen, okay das ist gut, das könnte man noch anschauen?
+
+[50:42] Der konkreteste Mehrwert ist sicher, dass man mit gut gepflegten Daten plötzlich Zusammenhänge herstellen oder erkennen könnte, was man sonst nicht erkannt hätte, und sagen: Okay, ich kann diesen Weg auch nutzen, um meine Aktivitäten mit Marketing zu gestalten. Zum Beispiel indem man Firmen aus bestimmten Branchen mit einem klar erkennbaren Produktfokus gezielt mit passenden Katalogen oder Unterlagen anspricht.
+
+[51:17] Man kann dann auch besser sagen, welche Art von Unternehmen welches Potenzial hat und welche Ansprechpartner die entscheidenden sind. Es gibt bei großen Kunden viele einzelne Ansprechpartner, aber letztlich haben oft nur ein oder zwei Personen wirklich den Hut auf für das ganze Thema. Auf der Ansprechpartnerebene würde ich eher im Detail nachschauen, welche Cluster wirklich relevant sind, statt alle pauschal zu nutzen. Da geht es mir vor allem um diese Schlüsselpersonen. Und dann gibt es viele Mitentscheider, die in ein Projekt involviert sind, zu denen wir später keinen Kontakt mehr haben werden, weil wir Projektabwickler sind und keine Verbrauchsmaterialien liefern.
+
+[52:23] Okay, alles klar.
+
+[52:28] Ja, das waren alle Fragen. Vielen Dank.
+
+[52:33] Das heißt, ich stimme Ihnen zu.

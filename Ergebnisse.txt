@@ -1,0 +1,102 @@
+4 Ergebnisse
+
+Im Rahmen der Clusteranalyse wurden zunächst alle vier Verfahren, also K-Means, hierarchisches Clustering (Ward), DBSCAN und HDBSCAN, auf den Firmen-Datensatz angewendet. Anschließend erfolgte die gleiche Analyse auf dem Ansprechpartner-Datensatz in gleicher Reihenfolge. Die Ergebnisse aller Verfahren und Datensätze wurden in Excel-Dateien dokumentiert, in denen je Cluster der Mittelwert pro Merkmal ausgewiesen ist, um die Charakteristika der einzelnen Segmente vergleichbar zu machen. Für die Parameterwahl bei DBSCAN und HDBSCAN wurde mit Unterstützung des KI-Modells Claude (Sonnet 4.6) wurden verschiedene Parameterkombinationen systematisch getestet, wobei als Ziel eine Clusteranzahl zwischen 8 und 14 sowie ein möglichst geringer Noise-Anteil angestrebt wurde.
+
+
+4.1 Datensatz
+
+Der für die Firmenanalyse verwendete Datensatz umfasst nach Abschluss der Datentransformation und -bereinigung 547 Firmen, die durch insgesamt 20 skalierte Merkmale beschrieben werden. Diese setzen sich aus den drei RFM-Variablen (Recency, Frequency, Monetary Value), firmografischen Eigenschaften wie Branche, Größe und Region sowie One-Hot-kodierten Produktgruppen zusammen. Wichtig zu erwähnen ist, dass bei der Analyse anfangs ein starker Ausreißer zu erkennen war, der bei der Visualisierung weit von allen anderen Punkten entfernt war. Bei dieser Firma handelte es sich um einen speziellen Kunden und Partner der Firma, der für ein spezielles Marketing nicht relevant ist. Er wurde entfernt, damit die Visualisierung besser nachvollziehbar wird und vor allem K-means und Ward, wie oben erwähnt, stärker durch Ausreißer beeinflusst werden können.
+
+
+4.2 Clusteranalyse – Firmen
+
+4.2.1 K-Means
+
+Zur Bestimmung der optimalen Clusteranzahl wurden die Elbow-Methode und die Silhouette-Methode gemeinsam herangezogen. Die Elbow-Kurve zeigt den markantesten Knick bei k = 12. Auch der Silhouette-Plot weist für k = 12 ebenfalls den höchsten Wert auf, sodass k = 12 als optimale Clusteranzahl festgelegt wurde.
+
+Das K-Means-Modell mit k = 12 erzielte einen Silhouette Score von 0,3450 und einen Davies-Bouldin Index von 1,0964. Die resultierenden Cluster variieren erheblich in ihrer Größe: Der größte Cluster umfasst 96 Firmen (Cluster 6), der kleinste lediglich 3 Firmen (Cluster 9).
+
+
+4.2.2 Hierarchisches Clustering (Ward)
+
+Das Dendrogramm sowie die Berechnung von Silhouette Score und Davies-Bouldin Index für verschiedene Schnittebenen bildeten die Grundlage für die Wahl der Clusteranzahl. Der Silhouette Score steigt mit zunehmender Clusteranzahl zunächst deutlich und flacht ab k = 10 ab. Der Davies-Bouldin Index fällt von k = 10 auf k = 11 nochmals merklich, danach nur noch geringfügig. Ab k = 11 enthält die Lösung jedoch stets einen Cluster, der ausschließlich aus einer einzigen Firma besteht, was die praktische Interpretierbarkeit dieser Lösung einschränkt. Aus diesem Grund wurde k = 10 als optimale Clusteranzahl gewählt. Die Ward-Lösung mit 10 Clustern erzielte einen Silhouette Score von 0,3258 und einen Davies-Bouldin Index von 1,2692. Die Clustergrößen reichen von 7 (Cluster 1) bis 154 Firmen (Cluster 9).
+
+
+4.2.3 DBSCAN
+
+Der k-Distance Plot lieferte für die Parameterbestimmung nur begrenzt verwertbare Hinweise.  Um eine Vergleichbarkeit mit HDBSCAN herzustellen, wurde jene Konfiguration gewählt, die bei ähnlichem Noise-Anteil wie HDBSCAN die besten Qualitätsmetriken erzielte.
+
+Die finale Konfiguration (eps = 3,7) ergibt 10 Cluster bei einem Noise-Anteil von 6,2 % (34 Firmen). Der Silhouette Score beträgt 0,3591, der Davies-Bouldin Index 1,1459. Auffällig ist, dass DBSCAN einen dominanten Großcluster bildet: Cluster 0 umfasst mit 269 Firmen über die Hälfte aller geclusterten Datenpunkte (52,4 %), während die übrigen neun Cluster mit 6 bis 46 Firmen deutlich kleiner ausfallen.
+
+Es ist zu beachten, dass Silhouette Score und Davies-Bouldin Index bei DBSCAN ausschließlich für die tatsächlich einem Cluster zugeordneten Datenpunkte berechnet wurden, da Noise-Punkte keine Clusterzugehörigkeit besitzen und die Distanzberechnung verzerren würden. Die berichteten Metriken sind daher nicht unmittelbar mit jenen von K-Means und Ward vergleichbar, bei denen alle Punkte einem Cluster zugeordnet sind.
+
+
+4.2.4 HDBSCAN
+
+Mit den gewählten Parametern identifizierte HDBSCAN 11 Cluster bei einem Noise-Anteil von 6,2 % (34 Firmen). Der Silhouette Score beträgt 0,4184, der Davies-Bouldin Index 0,9144. Im Unterschied zu DBSCAN sind die Clustergrößen deutlich ausgeglichener und reichen von 33 (Cluster 0 und Cluster 7) bis 95 Firmen (Cluster 9). Wie bei DBSCAN werden auch hier Firmen mit besonders hohem Umsatz – darunter ÖBB-Holding AG, Vinzenz Gruppe, McDonald's Franchise GmbH und Wiener Gesundheitsverbund – als Noise klassifiziert, da ihr Umsatzprofil zu stark von der übrigen Datenmasse abweicht, um von den Dichtekriterien einem regulären Cluster zugeordnet zu werden.
+
+
+4.2.5 Methodenvergleich
+
+Die folgende Tabelle fasst die Ergebnisse aller vier Verfahren zusammen:
+
+Methode             | Cluster | Silhouette | Davies-Bouldin | Noise
+--------------------|---------|------------|----------------|------
+K-Means (k=12)      |      12 |     0,3450 |         1,0964 |  0,0 %
+Hierarchical (Ward) |      10 |     0,3258 |         1,2692 |  0,0 %
+DBSCAN (eps=3,7)    |      10 |     0,3591 |         1,1459 |  6,2 %
+HDBSCAN             |      11 |     0,4184 |         0,9144 |  6,2 %
+
+HDBSCAN erzielt die besten Metrikwerte, ist jedoch aufgrund der selektiven Metrikkalkulation (nur geclusterte Punkte) nicht direkt mit den vollständig zuteilenden Verfahren vergleichbar. Unter K-Means und Ward übertrifft K-Means in dieser Konfiguration Ward in beiden Metriken, allerdings verwendet Ward auch nur 10 Cluster statt 12, was zu einer weniger komplexen lösung führt mit relative ähnlichen Werten. Unter den dichtebasierten Verfahren erzielt HDBSCAN sowohl beim Silhouette Score als auch beim Davies-Bouldin Index die besseren Werte.
+
+Die PCA-Visualisierung (Reduktion auf zwei Dimensionen, erklärte Varianz: PC1 = 18,8 %, PC2 = 10,9 %, gesamt 29,7 %) zeigt, dass die Datenstruktur in niedrigdimensionaler Darstellung kein klar abgrenzbares Clustermuster aufweist, was mit den moderaten Metrikwerten der vollständig zuteilenden Verfahren konsistent ist.
+
+
+4.3 Clusteranalyse – Ansprechpartner
+
+Der Ansprechpartner-Datensatz umfasst nach Abschluss der Datentransformation 1.126 Ansprechpartner. Die Vorgehensweise zur Parameterbestimmung war bei allen vier Verfahren identisch zu jener auf der Firmenebene.
+
+
+4.3.1 K-Means
+
+Die gemeinsame Auswertung von Elbow-Kurve und Silhouette-Plot führte zur Wahl von k = 12 als optimaler Clusteranzahl.
+
+Das K-Means-Modell mit k = 12 erzielte einen Silhouette Score von 0,2096 und einen Davies-Bouldin Index von 1,4190. Die Clustergrößen variieren erheblich: Den größten Cluster bilden Cluster 3 und Cluster 6 mit jeweils 187 Ansprechpartnern, den kleinsten Cluster 10 mit lediglich 2 Ansprechpartnern.
+
+
+4.3.2 Hierarchisches Clustering (Ward)
+
+Das Dendrogramm sowie die Validierungsmetriken für verschiedene Schnittebenen führten zur Wahl von k = 14 als optimaler Clusteranzahl.
+
+Die Ward-Lösung mit 14 Clustern erzielte einen Silhouette Score von 0,2352 und einen Davies-Bouldin Index von 1,2818. Die Clustergrößen variieren stark: Cluster 3 umfasst mit 501 Ansprechpartnern knapp die Hälfte des gesamten Datensatzes, während Cluster 9 lediglich 2 Ansprechpartner enthält.
+
+
+4.3.3 DBSCAN
+
+Im Unterschied zu den Firmen lässt sich der Noise-Anteil bei DBSCAN auf dem Ansprechpartner-Datensatz nicht auf ein vergleichbares Niveau wie bei HDBSCAN reduzieren: Bereits bei einem Noise-Anteil von 15 % bündelt DBSCAN einen Großteil der Ansprechpartner in einem einzigen Cluster, was die Segmentierung inhaltlich unbrauchbar macht. Dieses Ungleichgewicht ist im Ansprechpartner-Datensatz nicht vermeidbar.
+
+Die finale Konfiguration (eps = 3,7) ergibt 13 Cluster bei einem Noise-Anteil von 7,0 % (79 Ansprechpartner). Der Silhouette Score beträgt 0,2724, der Davies-Bouldin Index 1,1376. Wie bei den Firmen bildet DBSCAN auch hier einen dominanten Großcluster: Cluster 0 umfasst mit 704 Ansprechpartnern 67,2 % aller geclusterten Datenpunkte. Die übrigen zwölf Cluster reichen von 9 bis 63 Ansprechpartnern.
+
+
+4.3.4 HDBSCAN
+
+Eine Noise-Rate unter 15 % führte beim Ansprechpartner-Datensatz zu keiner inhaltlich sinnvollen Clusterstruktur. Die gewählten Parameter ergeben daher 14 Cluster bei einem Noise-Anteil von 15,0 % (169 Ansprechpartner). Der Silhouette Score beträgt 0,2853, der Davies-Bouldin Index 1,1619. Die Clustergrößen sind im Vergleich zu DBSCAN deutlich ausgeglichener und reichen von 50 (Cluster 0, 1 und 2) bis 115 Ansprechpartnern (Cluster 7).
+
+
+4.3.5 Methodenvergleich
+
+Methode             | Cluster | Silhouette | Davies-Bouldin | Noise
+--------------------|---------|------------|----------------|-------
+K-Means (k=12)      |      12 |     0,2096 |         1,4190 |  0,0 %
+Hierarchical (Ward) |      14 |     0,2352 |         1,2818 |  0,0 %
+DBSCAN (eps=3,7)    |      13 |     0,2724 |         1,1376 |  7,0 %
+HDBSCAN             |      14 |     0,2853 |         1,1619 | 15,0 %
+
+Ward übertrifft K-Means in beiden Metriken, allerdings werden hier mit dem Ward Cluster mehr cluster gebildet. HDBSCAN und DBSCAN erzielen ähnlich hohe Werte, der Silhouette Score ist bei HDBSCAN etwas höher, während der DBI beim DBSCAN etwas besser ist. Der HDBSCAN produziert auch mehr noise als der DBSCAN und erzeugt einen Cluster mehr. 
+
+
+4.4 Vergleich Firmen und Ansprechpartner
+
+Die Qualitätsmetriken sind auf der Ansprechpartner-Ebene über alle vier Verfahren hinweg schlechter als auf der Firmenebene. Der Rückgang ist bei den vollständig zuteilenden Verfahren besonders ausgeprägt: Der Silhouette Score sinkt bei K-Means von 0,3450 auf 0,2096 und bei Ward von 0,3258 auf 0,2352; der Davies-Bouldin Index steigt bei K-Means von 1,0964 auf 1,4190. 
+
+Auffällig ist, dass DBSCAN und HDBSCAN in beiden Datensätzen Datenpunkte mit besonders hohem Umsatz als Noise klassifizieren. Hinsichtlich der Clustergrößenverteilung zeigt DBSCAN in beiden Datensätzen die Tendenz, einen dominanten Großcluster zu bilden: Im Firmen-Datensatz enthält Cluster 0 bereits 52,4 % aller geclusterten Firmen, im Ansprechpartner-Datensatz sogar 67,2 %. HDBSCAN hingegen erzeugt in beiden Fällen deutlich ausgeglichenere Clustergrößen.
